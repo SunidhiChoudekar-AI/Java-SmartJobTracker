@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.adzuna.in)",
+      "Bash(sqlite3:*)",
+      "Bash(javac -cp \"src/main/java;lib/*\" src/main/java/com/jobtracker/ScraperTest.java src/main/java/com/jobtracker/scraper/JobScraper.java src/main/java/com/jobtracker/dao/*.java src/main/java/com/jobtracker/model/*.java)",
+      "Bash(java -cp \"src/main/java;lib/*\" com.jobtracker.ScraperTest)",
+      "Bash(mvn exec:java:*)",
+      "Bash(mvn clean:*)",
+      "Bash(mvn package:*)",
+      "Bash(java -jar target/smart-job-tracker-1.0.jar)"
+    ]
+  }
+}
