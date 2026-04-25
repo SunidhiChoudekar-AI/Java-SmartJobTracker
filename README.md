@@ -47,6 +47,7 @@ chmod +x run.sh
 ```
 
 ### Powershell
+Create an App Password from Google Account Settings and follow the commands below.
 ```cmd
 cd SmartJobTracker
 $env:GMAIL_USERNAME="senderaccount@gmail.com"
