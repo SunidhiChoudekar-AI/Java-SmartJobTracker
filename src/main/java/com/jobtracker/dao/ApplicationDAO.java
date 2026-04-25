@@ -37,11 +37,25 @@ public class ApplicationDAO {
         return list;
     }
 
+    public List<Application> getAllApplications(int userId) throws SQLException {
+        return findByUser(userId);
+    }
+
     public Application findById(int id, int userId) throws SQLException {
         String sql = "SELECT * FROM applications WHERE id = ? AND user_id = ?";
         try (PreparedStatement ps = DatabaseManager.getInstance().getConnection().prepareStatement(sql)) {
             ps.setInt(1, id);
             ps.setInt(2, userId);
+            ResultSet rs = ps.executeQuery();
+            if (rs.next()) return mapRow(rs);
+        }
+        return null;
+    }
+
+    public Application getApplicationById(int id) throws SQLException {
+        String sql = "SELECT * FROM applications WHERE id = ?";
+        try (PreparedStatement ps = DatabaseManager.getInstance().getConnection().prepareStatement(sql)) {
+            ps.setInt(1, id);
             ResultSet rs = ps.executeQuery();
             if (rs.next()) return mapRow(rs);
         }
@@ -115,5 +129,25 @@ public class ApplicationDAO {
             ps.setInt(3, userId);
             return ps.executeUpdate() > 0;
         }
+    }
+
+    public List<Application> getApplicationsWithUpcomingDeadlines(int userId, int days) throws SQLException {
+        List<Application> list = new ArrayList<>();
+        String sql = """
+            SELECT *
+            FROM applications
+            WHERE user_id = ?
+              AND deadline IS NOT NULL
+              AND deadline != ''
+              AND date(deadline) BETWEEN date('now') AND date('now', '+' || ? || ' days')
+            ORDER BY date(deadline) ASC
+        """;
+        try (PreparedStatement ps = DatabaseManager.getInstance().getConnection().prepareStatement(sql)) {
+            ps.setInt(1, userId);
+            ps.setInt(2, days);
+            ResultSet rs = ps.executeQuery();
+            while (rs.next()) list.add(mapRow(rs));
+        }
+        return list;
     }
 }

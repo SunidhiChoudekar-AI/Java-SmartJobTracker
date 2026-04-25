@@ -1,4 +1,4 @@
-# Smart Job & Internship Tracker
+# Smart Job & Internship Tracker Enhancements
 
 A full-stack Java web application to track job/internship applications with a built-in Selenium-powered job scraper.
 
@@ -46,10 +46,12 @@ chmod +x run.sh
 ./run.sh
 ```
 
-### Windows
+### Powershell
 ```cmd
 cd SmartJobTracker
-run.bat
+$env:GMAIL_USERNAME="senderaccount@gmail.com"
+$env:GMAIL_APP_PASSWORD="sender-account-app-password"
+.\run.bat
 ```
 
 Then open **http://localhost:8080** in your browser.
