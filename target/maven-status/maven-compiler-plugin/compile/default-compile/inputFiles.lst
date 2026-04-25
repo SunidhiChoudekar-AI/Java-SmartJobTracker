@@ -1,22 +1,25 @@
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\controller\ProfileController.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\dao\DatabaseManager.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\scraper\JobScraper.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\util\JsonUtil.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\dao\ApplicationDAO.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\dao\UserDAO.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\App.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\controller\ApplicationController.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\dao\ScrapedJobDAO.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\ScraperTest.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\StaticFileHandler.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\util\SessionManager.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\model\Application.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\dao\ProfileDAO.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\controller\AuthController.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\util\BaseHandler.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\model\User.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\util\PasswordUtil.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\scraper\AdzunaJobScraper.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\model\ScrapedJob.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\controller\JobScraperController.java
-E:\Java-SmartJobTracker\src\main\java\com\jobtracker\model\UserProfile.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\dao\ApplicationDAO.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\util\OtpUtil.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\scraper\JobScraper.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\dao\ScrapedJobDAO.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\dao\UserDAO.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\controller\AuthController.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\App.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\dao\DatabaseManager.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\dao\ProfileDAO.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\util\BaseHandler.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\controller\JobScraperController.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\model\User.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\model\Application.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\StaticFileHandler.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\scraper\AdzunaJobScraper.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\model\UserProfile.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\util\SessionManager.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\controller\ApplicationController.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\util\CsvUtil.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\controller\ProfileController.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\model\ScrapedJob.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\ScraperTest.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\service\EmailService.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\util\JsonUtil.java
+D:\Study\Sem VI\Java\project\working-pro\SmartJobTracker-Email&CSV\src\main\java\com\jobtracker\util\PasswordUtil.java

@@ -40,7 +40,7 @@ if not exist target\smart-job-tracker-1.0.jar (
     exit /b 1
 )
 
-echo [INFO] Starting server on http://localhost:%APP_PORT%
+echo [INFO] Starting server. Preferred URL: http://localhost:%APP_PORT%
 echo.
 
 set "PORT=%APP_PORT%"

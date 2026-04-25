@@ -3,6 +3,8 @@ package com.jobtracker.dao;
 import com.jobtracker.model.User;
 
 import java.sql.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class UserDAO {
 
@@ -40,6 +42,34 @@ public class UserDAO {
             }
         }
         return null;
+    }
+
+    public String getEmailByUserId(int userId) throws SQLException {
+        String sql = "SELECT email FROM users WHERE id = ?";
+        try (PreparedStatement ps = DatabaseManager.getInstance().getConnection().prepareStatement(sql)) {
+            ps.setInt(1, userId);
+            ResultSet rs = ps.executeQuery();
+            if (rs.next()) return rs.getString("email");
+        }
+        return null;
+    }
+
+    public List<User> findAll() throws SQLException {
+        List<User> users = new ArrayList<>();
+        String sql = "SELECT * FROM users";
+        try (PreparedStatement ps = DatabaseManager.getInstance().getConnection().prepareStatement(sql)) {
+            ResultSet rs = ps.executeQuery();
+            while (rs.next()) {
+                User u = new User();
+                u.setId(rs.getInt("id"));
+                u.setName(rs.getString("name"));
+                u.setEmail(rs.getString("email"));
+                u.setPassword(rs.getString("password"));
+                u.setCreatedAt(rs.getString("created_at"));
+                users.add(u);
+            }
+        }
+        return users;
     }
 
     public User create(String name, String email, String hashedPassword) throws SQLException {

@@ -38,7 +38,7 @@ if [ $? -ne 0 ]; then
 fi
 
 echo "[INFO] Build successful!"
-echo "[INFO] Starting server on http://localhost:8080"
+echo "[INFO] Starting server. Preferred URL: http://localhost:${PORT:-8080}"
 echo ""
 
 java -jar target/smart-job-tracker-1.0.jar
